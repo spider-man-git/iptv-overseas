@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-01T16:12:11.156775+00:00",
+  "checked_at_utc": "2026-12-02T21:40:11.535277+00:00",
   "runner": "cloud runner, not the viewer home network",
   "scope": "3 HLS segments, offline video metadata and one decoded frame; not long-term stability or channel-identity verification",
   "broad_outage": false,
@@ -20,29 +20,29 @@
       "url_hash": "f0c8e27a669b084ae20898b87048c76bac74a7af5aa442fc53b0b0109ad5f367",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 308,
+      "playlist_response_ms": 483,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 1.981,
-          "bytes": 3277028
+          "download_s": 1.32,
+          "bytes": 3070604
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.704,
-          "bytes": 3167988
+          "download_s": 1.182,
+          "bytes": 3278908
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.46,
-          "bytes": 3121740
+          "download_s": 1.362,
+          "bytes": 3245820
         }
       ],
-      "max_download_ratio": 0.33,
+      "max_download_ratio": 0.227,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 5.34
+      "elapsed_s": 4.67
     },
     {
       "id": "TaiwanIndigenousTV.tw",
@@ -50,7 +50,7 @@
       "url_hash": "ff679de576c04dae743cb208a769b2d0245befb0dd0dea619fb2d29fdf676fe1",
       "status": "untestable",
       "reason": "encrypted media is not tested",
-      "elapsed_s": 1.17
+      "elapsed_s": 1.92
     },
     {
       "id": "凤凰中文",
@@ -58,7 +58,7 @@
       "url_hash": "30ac0139bdbc2061dbb0cbec1a12c5bcbb496071afd95317535c4d7ab3fe07b6",
       "status": "fail",
       "reason": "ValueError: HTTP 404",
-      "elapsed_s": 0.07
+      "elapsed_s": 0.23
     },
     {
       "id": "凤凰资讯",
@@ -66,7 +66,7 @@
       "url_hash": "97ce0f65a069cfc440428e6ec1e9256216f443a6b67e138e280484f1d8f3c292",
       "status": "fail",
       "reason": "ValueError: HTTP 404",
-      "elapsed_s": 0.07
+      "elapsed_s": 0.24
     },
     {
       "id": "凤凰香港",
@@ -74,7 +74,7 @@
       "url_hash": "71442dc4821b5f44eb4fdd7462c815bc15c634d19630d259b72916d22bd339ae",
       "status": "fail",
       "reason": "ValueError: HTTP 404",
-      "elapsed_s": 0.07
+      "elapsed_s": 0.23
     },
     {
       "id": "TVBS亚洲",
@@ -82,29 +82,29 @@
       "url_hash": "187bd475eb50771056b345ad9e5b313f8f839e5dbfd296a60194eee49607c581",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 99,
+      "playlist_response_ms": 444,
       "samples": [
         {
-          "duration_s": 6.006,
-          "download_s": 1.206,
-          "bytes": 2023068
-        },
-        {
           "duration_s": 5.972633,
-          "download_s": 1.66,
-          "bytes": 2077400
+          "download_s": 1.708,
+          "bytes": 1956892
         },
         {
           "duration_s": 6.006,
-          "download_s": 5.134,
-          "bytes": 2032844
+          "download_s": 2.881,
+          "bytes": 2048448
+        },
+        {
+          "duration_s": 6.006,
+          "download_s": 2.25,
+          "bytes": 2051080
         }
       ],
-      "max_download_ratio": 0.855,
+      "max_download_ratio": 0.48,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 8.33
+      "elapsed_s": 7.51
     },
     {
       "id": "民视新闻",
@@ -112,29 +112,29 @@
       "url_hash": "77268d879fcbf09a56354aa86e4e36619d7e5812f7267041d307955eb824301b",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 86,
+      "playlist_response_ms": 137,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 3.508,
-          "bytes": 2034536
-        },
-        {
-          "duration_s": 5.972633,
-          "download_s": 1.802,
-          "bytes": 2055592
+          "download_s": 0.949,
+          "bytes": 2121016
         },
         {
           "duration_s": 6.006,
-          "download_s": 1.567,
-          "bytes": 2053148
+          "download_s": 3.075,
+          "bytes": 1948432
+        },
+        {
+          "duration_s": 6.006,
+          "download_s": 2.263,
+          "bytes": 1990356
         }
       ],
-      "max_download_ratio": 0.584,
+      "max_download_ratio": 0.512,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 7.2
+      "elapsed_s": 7.51
     },
     {
       "id": "ABCNews.au",
@@ -142,29 +142,29 @@
       "url_hash": "6250248a9386318e205bd783d428838e45f85904c157041c13a6fc4e0682a40b",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 303,
+      "playlist_response_ms": 97,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.202,
-          "bytes": 866868
+          "download_s": 0.13,
+          "bytes": 2139440
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.913,
-          "bytes": 830772
+          "download_s": 0.107,
+          "bytes": 1343824
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.049,
-          "bytes": 959552
+          "download_s": 0.233,
+          "bytes": 1444968
         }
       ],
-      "max_download_ratio": 0.319,
+      "max_download_ratio": 0.039,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 3.9
+      "elapsed_s": 1.36
     },
     {
       "id": "AfricanewsEnglish.fr",
@@ -172,29 +172,29 @@
       "url_hash": "75e3638a2fbaadd0366773914a6bdb03185fe1c850079ee3dc851798ba70e6b0",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 426,
+      "playlist_response_ms": 1396,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 1.206,
-          "bytes": 2605304
+          "download_s": 1.76,
+          "bytes": 2635384
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.187,
-          "bytes": 2641400
+          "download_s": 1.143,
+          "bytes": 2596280
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.259,
-          "bytes": 2608312
+          "download_s": 1.8,
+          "bytes": 2698552
         }
       ],
-      "max_download_ratio": 0.21,
+      "max_download_ratio": 0.3,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 4.41
+      "elapsed_s": 6.71
     },
     {
       "id": "AlJazeera.qa",
@@ -202,29 +202,29 @@
       "url_hash": "918aa398fd1b9a3374636e0c577116c317293afc4b733d139094349b0cdd799a",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 1227,
+      "playlist_response_ms": 138,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.258,
-          "bytes": 3643440
+          "download_s": 0.383,
+          "bytes": 3515036
         },
         {
           "duration_s": 6.0,
-          "download_s": 5.934,
-          "bytes": 3454876
+          "download_s": 0.487,
+          "bytes": 3658292
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.464,
-          "bytes": 3650020
+          "download_s": 0.374,
+          "bytes": 3471232
         }
       ],
-      "max_download_ratio": 0.989,
+      "max_download_ratio": 0.081,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 8.45
+      "elapsed_s": 1.93
     },
     {
       "id": "AlMashhad.ae",
@@ -232,29 +232,29 @@
       "url_hash": "75b9877c1505a314886e9da58036730005b422a5482b717e23b32dfa19da1593",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 294,
+      "playlist_response_ms": 305,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.696,
-          "bytes": 2075144
+          "download_s": 1.515,
+          "bytes": 2334208
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.723,
-          "bytes": 2207308
+          "download_s": 1.444,
+          "bytes": 2316912
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.717,
-          "bytes": 2414860
+          "download_s": 1.228,
+          "bytes": 2327064
         }
       ],
-      "max_download_ratio": 0.12,
+      "max_download_ratio": 0.253,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 2.98
+      "elapsed_s": 5.24
     },
     {
       "id": "ArirangUN.kr",
@@ -262,29 +262,29 @@
       "url_hash": "432bfa1217ae91e47a4574cf27c3b30ae1817ec1c53b58f168aee260144378dd",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 660,
+      "playlist_response_ms": 718,
       "samples": [
         {
           "duration_s": 2.002,
-          "download_s": 1.913,
-          "bytes": 1047912
+          "download_s": 1.492,
+          "bytes": 842052
         },
         {
           "duration_s": 2.002,
-          "download_s": 0.216,
-          "bytes": 1046220
+          "download_s": 0.171,
+          "bytes": 880592
         },
         {
           "duration_s": 2.002,
-          "download_s": 0.286,
-          "bytes": 958800
+          "download_s": 0.79,
+          "bytes": 891496
         }
       ],
-      "max_download_ratio": 0.956,
+      "max_download_ratio": 0.745,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 3.61
+      "elapsed_s": 3.91
     },
     {
       "id": "CBSNewsBaltimore.us",
@@ -292,29 +292,29 @@
       "url_hash": "d30ffdc71eeeff3e395f7fbce1a70c17d88d22b85e3c859c3ec0d4c323bf4330",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 100,
+      "playlist_response_ms": 129,
       "samples": [
         {
           "duration_s": 2.0,
-          "download_s": 0.51,
-          "bytes": 656120
+          "download_s": 0.191,
+          "bytes": 827576
         },
         {
           "duration_s": 2.0,
-          "download_s": 0.158,
-          "bytes": 740344
+          "download_s": 0.129,
+          "bytes": 761400
         },
         {
           "duration_s": 2.0,
-          "download_s": 0.804,
-          "bytes": 776440
+          "download_s": 0.137,
+          "bytes": 716280
         }
       ],
-      "max_download_ratio": 0.402,
+      "max_download_ratio": 0.096,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 1.96
+      "elapsed_s": 0.8
     },
     {
       "id": "CityNewsToronto.ca",
@@ -322,29 +322,29 @@
       "url_hash": "2fb074d7300ed2b9402b00f5906eb765ff965561081dda69a7d9339da74978a2",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 103,
+      "playlist_response_ms": 439,
       "samples": [
         {
           "duration_s": 5.005,
-          "download_s": 0.099,
-          "bytes": 2047508
+          "download_s": 0.102,
+          "bytes": 1999568
         },
         {
           "duration_s": 5.005,
-          "download_s": 0.218,
-          "bytes": 2055216
+          "download_s": 0.393,
+          "bytes": 2049012
         },
         {
           "duration_s": 5.005,
-          "download_s": 0.139,
-          "bytes": 2059728
+          "download_s": 0.547,
+          "bytes": 2056720
         }
       ],
-      "max_download_ratio": 0.044,
+      "max_download_ratio": 0.109,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 0.87
+      "elapsed_s": 1.94
     },
     {
       "id": "CNNenEspanol.us",
@@ -352,29 +352,29 @@
       "url_hash": "77cba2fa53598b2dc18aa8010089af10c198d1fa15db91aed45ca31a8715a5b9",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 88,
+      "playlist_response_ms": 59,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.109,
-          "bytes": 3185472
+          "download_s": 0.078,
+          "bytes": 3332300
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.889,
-          "bytes": 3219688
+          "download_s": 0.083,
+          "bytes": 3102000
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.652,
-          "bytes": 3107076
+          "download_s": 0.111,
+          "bytes": 3177012
         }
       ],
-      "max_download_ratio": 0.148,
+      "max_download_ratio": 0.018,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 2.36
+      "elapsed_s": 0.97
     },
     {
       "id": "BloombergTV.us",
@@ -382,7 +382,7 @@
       "url_hash": "ce739c369283cd1027c2861790a3dc22f5ce135235805778b144660b393baa27",
       "status": "untestable",
       "reason": "HTTP access restriction 403",
-      "elapsed_s": 0.36
+      "elapsed_s": 0.18
     },
     {
       "id": "BloombergOriginals.us",
@@ -390,7 +390,7 @@
       "url_hash": "905b7cffaec130f2aa4830cb608d72f71237515218b2efe7d79d386224b26ed7",
       "status": "untestable",
       "reason": "HTTP access restriction 403",
-      "elapsed_s": 0.32
+      "elapsed_s": 0.21
     },
     {
       "id": "CNBCArabiya.ae",
@@ -398,29 +398,29 @@
       "url_hash": "543316a4826e8755bed1004f6815728c3acaf472233b54308f515d1ed9c46b40",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 160,
+      "playlist_response_ms": 511,
       "samples": [
         {
           "duration_s": 4.0,
-          "download_s": 0.24,
-          "bytes": 1737120
+          "download_s": 1.689,
+          "bytes": 1695196
         },
         {
           "duration_s": 4.0,
-          "download_s": 0.224,
-          "bytes": 1747460
+          "download_s": 1.846,
+          "bytes": 1717944
         },
         {
           "duration_s": 4.0,
-          "download_s": 1.024,
-          "bytes": 1858756
+          "download_s": 1.987,
+          "bytes": 1733360
         }
       ],
-      "max_download_ratio": 0.256,
+      "max_download_ratio": 0.497,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 2.06
+      "elapsed_s": 6.74
     },
     {
       "id": "CNBCTV18.in",
@@ -428,29 +428,29 @@
       "url_hash": "7174912e8a5058509aa8a9dc80cea2f169ed5f47842e6722ce4b7c79f073f942",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 63,
+      "playlist_response_ms": 733,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.114,
+          "download_s": 0.734,
+          "bytes": 1769080
+        },
+        {
+          "duration_s": 5.76,
+          "download_s": 2.537,
+          "bytes": 1669816
+        },
+        {
+          "duration_s": 6.0,
+          "download_s": 2.985,
           "bytes": 1699896
-        },
-        {
-          "duration_s": 6.0,
-          "download_s": 0.235,
-          "bytes": 1772088
-        },
-        {
-          "duration_s": 6.0,
-          "download_s": 0.093,
-          "bytes": 1751032
         }
       ],
-      "max_download_ratio": 0.039,
+      "max_download_ratio": 0.497,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.03
+      "elapsed_s": 7.44
     },
     {
       "id": "CNAOriginals.sg",
@@ -458,29 +458,29 @@
       "url_hash": "2c766666d3fa677b5e40cfdec64503cd4336fc8bf384e6d1a550e3d8b66c39f0",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 334,
+      "playlist_response_ms": 39,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.854,
-          "bytes": 2833536
+          "download_s": 0.085,
+          "bytes": 3038832
         },
         {
-          "duration_s": 3.57023,
-          "download_s": 0.67,
-          "bytes": 1904440
+          "duration_s": 6.006,
+          "download_s": 0.081,
+          "bytes": 3467472
         },
         {
-          "duration_s": 2.43577,
-          "download_s": 0.661,
-          "bytes": 1629960
+          "duration_s": 6.006,
+          "download_s": 1.267,
+          "bytes": 3476684
         }
       ],
-      "max_download_ratio": 0.271,
+      "max_download_ratio": 0.211,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 3.12
+      "elapsed_s": 2.09
     },
     {
       "id": "BBCEarth.uk",
@@ -488,29 +488,29 @@
       "url_hash": "0a70f508006a2738cf7d678e620c1074b9d27de41826af53ab7e8774a25f0534",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 58,
+      "playlist_response_ms": 416,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.12,
-          "bytes": 2618840
+          "download_s": 0.081,
+          "bytes": 3175884
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.12,
-          "bytes": 3330044
+          "download_s": 0.102,
+          "bytes": 3502252
         },
         {
-          "duration_s": 1.267933,
-          "download_s": 0.118,
-          "bytes": 697668
+          "duration_s": 6.006,
+          "download_s": 1.115,
+          "bytes": 2689528
         }
       ],
-      "max_download_ratio": 0.093,
+      "max_download_ratio": 0.186,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 0.99
+      "elapsed_s": 1.89
     },
     {
       "id": "CuriosityNOW.de",
@@ -518,29 +518,29 @@
       "url_hash": "ff18369c6c0bfe0b021cc8dbc8c21ddcca199f72af45a47dfba899fd77f4a642",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 119,
+      "playlist_response_ms": 258,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.216,
-          "bytes": 3225140
+          "download_s": 0.717,
+          "bytes": 3257476
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.233,
-          "bytes": 3315568
+          "download_s": 0.633,
+          "bytes": 3420660
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.225,
-          "bytes": 3409756
+          "download_s": 0.698,
+          "bytes": 3405432
         }
       ],
-      "max_download_ratio": 0.039,
+      "max_download_ratio": 0.119,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.18
+      "elapsed_s": 2.7
     },
     {
       "id": "HistoryHit.uk",
@@ -548,29 +548,29 @@
       "url_hash": "288bb2eaa62e287044b8694f717958509975d9236307e9788850226e94319892",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 129,
+      "playlist_response_ms": 38,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.147,
-          "bytes": 3171748
+          "download_s": 0.086,
+          "bytes": 3076996
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.148,
-          "bytes": 3487212
+          "download_s": 0.102,
+          "bytes": 2519200
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.227,
-          "bytes": 3294136
+          "download_s": 0.684,
+          "bytes": 3203332
         }
       ],
-      "max_download_ratio": 0.038,
+      "max_download_ratio": 0.114,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 0.99
+      "elapsed_s": 1.09
     },
     {
       "id": "NatureTime.ca",
@@ -578,29 +578,29 @@
       "url_hash": "74068ab12d8d107c4852cb6c655222d2cd97653295270772cad8fb55d196116d",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 207,
+      "playlist_response_ms": 253,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.279,
-          "bytes": 3240368
+          "download_s": 0.667,
+          "bytes": 3246008
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.284,
-          "bytes": 3084704
+          "download_s": 0.681,
+          "bytes": 3139976
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.247,
-          "bytes": 3149752
+          "download_s": 0.68,
+          "bytes": 3215176
         }
       ],
-      "max_download_ratio": 0.047,
+      "max_download_ratio": 0.114,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.4
+      "elapsed_s": 2.72
     },
     {
       "id": "ACCDigitalNetwork.us",
@@ -608,29 +608,29 @@
       "url_hash": "c4dc51617bef8577ae0f4c76e253431eaa159d50063a82b704b7dcf3f57ef543",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 116,
+      "playlist_response_ms": 253,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.204,
-          "bytes": 4406156
+          "download_s": 0.609,
+          "bytes": 3826176
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.17,
-          "bytes": 4032976
+          "download_s": 0.244,
+          "bytes": 4540012
         },
         {
-          "duration_s": 6.006,
-          "download_s": 0.286,
-          "bytes": 3383624
+          "duration_s": 5.972633,
+          "download_s": 0.706,
+          "bytes": 3987292
         }
       ],
-      "max_download_ratio": 0.048,
+      "max_download_ratio": 0.118,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.1
+      "elapsed_s": 1.99
     },
     {
       "id": "beINSPORTSXTRA.us",
@@ -638,29 +638,29 @@
       "url_hash": "6cbb62ac3ee0eae38e0c7635d3b39cdd28c34dac8a158e61175a7bb9b1730dee",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 122,
+      "playlist_response_ms": 46,
       "samples": [
         {
-          "duration_s": 6.006,
-          "download_s": 0.174,
-          "bytes": 3157460
+          "duration_s": 4.37103,
+          "download_s": 0.074,
+          "bytes": 1767388
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.198,
-          "bytes": 2690656
+          "download_s": 0.177,
+          "bytes": 3142044
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.22,
-          "bytes": 3646448
+          "download_s": 0.088,
+          "bytes": 3456756
         }
       ],
-      "max_download_ratio": 0.037,
+      "max_download_ratio": 0.029,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.04
+      "elapsed_s": 0.65
     },
     {
       "id": "EurovisionSport.uk",
@@ -668,29 +668,29 @@
       "url_hash": "ceb3797b37b5bde3207603d1f53b75ffd648c2ab54f51e4146073f731466de2d",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 91,
+      "playlist_response_ms": 110,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.963,
-          "bytes": 3923184
+          "download_s": 1.388,
+          "bytes": 4004588
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.994,
-          "bytes": 4762980
+          "download_s": 1.42,
+          "bytes": 4509180
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.982,
-          "bytes": 4582500
+          "download_s": 1.38,
+          "bytes": 4925224
         }
       ],
-      "max_download_ratio": 0.166,
+      "max_download_ratio": 0.237,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 3.38
+      "elapsed_s": 4.53
     },
     {
       "id": "FloHockey.us",
@@ -698,29 +698,29 @@
       "url_hash": "e10aee0ef6935a2f23d83a6b235a1364269662c7e4547eff9f1a4003e9d0d180",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 47,
+      "playlist_response_ms": 252,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.133,
-          "bytes": 3395656
+          "download_s": 0.195,
+          "bytes": 3313124
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.112,
-          "bytes": 3338504
+          "download_s": 0.079,
+          "bytes": 3353920
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.236,
-          "bytes": 3314816
+          "download_s": 0.209,
+          "bytes": 3358056
         }
       ],
-      "max_download_ratio": 0.039,
+      "max_download_ratio": 0.035,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 0.97
+      "elapsed_s": 0.92
     },
     {
       "id": "FloRacing.us",
@@ -728,29 +728,29 @@
       "url_hash": "28283a1615550316606a0bd205f8f22c691187a41bbc436685bac165679d3506",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 99,
+      "playlist_response_ms": 268,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.14,
-          "bytes": 3334932
+          "download_s": 0.121,
+          "bytes": 3391520
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.167,
-          "bytes": 3311432
+          "download_s": 0.109,
+          "bytes": 3358056
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.111,
-          "bytes": 3392460
+          "download_s": 0.134,
+          "bytes": 3310492
         }
       ],
-      "max_download_ratio": 0.028,
+      "max_download_ratio": 0.022,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 0.79
+      "elapsed_s": 0.81
     },
     {
       "id": "BBCDrama.uk",
@@ -758,29 +758,29 @@
       "url_hash": "a6cf523a6a61cb83b19ce74abeb6b7d70e3433ffcb99c61f2b2f298005707cb0",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 173,
+      "playlist_response_ms": 439,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.88,
-          "bytes": 3248076
+          "download_s": 1.263,
+          "bytes": 3295640
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.873,
-          "bytes": 3182652
+          "download_s": 0.36,
+          "bytes": 3202768
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.912,
-          "bytes": 3325156
+          "download_s": 1.249,
+          "bytes": 3206152
         }
       ],
-      "max_download_ratio": 0.152,
+      "max_download_ratio": 0.21,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 3.47
+      "elapsed_s": 3.86
     },
     {
       "id": "BounceXL.us",
@@ -788,29 +788,29 @@
       "url_hash": "85dca0c1af9f89b53ff92c08927ccd1ca29bb8ec73e162c3ff3b49ae7e1b2fef",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 117,
+      "playlist_response_ms": 44,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.343,
-          "bytes": 3317824
+          "download_s": 0.118,
+          "bytes": 3194120
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.264,
-          "bytes": 3426112
+          "download_s": 0.122,
+          "bytes": 3630844
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.281,
-          "bytes": 3425360
+          "download_s": 0.617,
+          "bytes": 3505072
         }
       ],
-      "max_download_ratio": 0.057,
+      "max_download_ratio": 0.103,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.65
+      "elapsed_s": 1.17
     },
     {
       "id": "Circle.us",
@@ -818,29 +818,29 @@
       "url_hash": "2d0e7735e68a2ff43e4c1d1e9706870a7945966cf52529e69b3ab127e10c1337",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 170,
+      "playlist_response_ms": 251,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.188,
-          "bytes": 3089028
+          "download_s": 0.686,
+          "bytes": 3279660
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.215,
-          "bytes": 3176824
+          "download_s": 0.662,
+          "bytes": 3019656
         },
         {
-          "duration_s": 6.006,
-          "download_s": 0.217,
-          "bytes": 3246384
+          "duration_s": 5.972633,
+          "download_s": 0.588,
+          "bytes": 2862112
         }
       ],
-      "max_download_ratio": 0.036,
+      "max_download_ratio": 0.114,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.2
+      "elapsed_s": 2.38
     },
     {
       "id": "FearFactor.us",
@@ -852,25 +852,25 @@
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.494,
-          "bytes": 3187916
+          "download_s": 0.235,
+          "bytes": 3141856
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.425,
-          "bytes": 3305980
+          "download_s": 0.242,
+          "bytes": 3414080
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.444,
-          "bytes": 2701184
+          "download_s": 0.236,
+          "bytes": 3241496
         }
       ],
-      "max_download_ratio": 0.082,
+      "max_download_ratio": 0.04,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.99
+      "elapsed_s": 1.17
     },
     {
       "id": "GREATromance.uk",
@@ -878,29 +878,29 @@
       "url_hash": "14b6b6a5927c642983ff3016746fa9ce81d372338b79af1eb9f2735315807a31",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 64,
+      "playlist_response_ms": 96,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.872,
-          "bytes": 2941636
+          "download_s": 0.176,
+          "bytes": 3249580
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.983,
-          "bytes": 3492664
+          "download_s": 0.176,
+          "bytes": 3299776
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.873,
-          "bytes": 3261800
+          "download_s": 0.332,
+          "bytes": 3090908
         }
       ],
-      "max_download_ratio": 0.164,
+      "max_download_ratio": 0.055,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 3.1
+      "elapsed_s": 1.03
     },
     {
       "id": "GritXtra.us",
@@ -908,29 +908,29 @@
       "url_hash": "58b2ae135f7bac7dc366d57a2e6c654243cfb02c7f2027ae1bf7c35608b9457e",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 119,
+      "playlist_response_ms": 44,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.373,
-          "bytes": 3381556
+          "download_s": 0.131,
+          "bytes": 3299964
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.368,
-          "bytes": 3585160
+          "download_s": 0.116,
+          "bytes": 3298836
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.49,
-          "bytes": 3414456
+          "download_s": 0.52,
+          "bytes": 3538160
         }
       ],
-      "max_download_ratio": 0.082,
+      "max_download_ratio": 0.087,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.85
+      "elapsed_s": 1.07
     },
     {
       "id": "HellsKitchen.us",
@@ -938,29 +938,29 @@
       "url_hash": "83bf382b7e55560e4891d1d87ac9bc41ac8f258cf8f88726b7fddaf87a2dc59f",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 243,
+      "playlist_response_ms": 301,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.115,
-          "bytes": 3231156
-        },
-        {
-          "duration_s": 6.006,
-          "download_s": 0.147,
-          "bytes": 3249204
+          "download_s": 1.123,
+          "bytes": 3194496
         },
         {
           "duration_s": 5.972633,
-          "download_s": 0.144,
-          "bytes": 3329292
+          "download_s": 1.121,
+          "bytes": 3302408
+        },
+        {
+          "duration_s": 6.006,
+          "download_s": 1.114,
+          "bytes": 3320456
         }
       ],
-      "max_download_ratio": 0.024,
+      "max_download_ratio": 0.188,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 0.87
+      "elapsed_s": 3.84
     },
     {
       "id": "MrBeanAnimated.uk",
@@ -968,29 +968,29 @@
       "url_hash": "5a7d14cc2ca5f368975639ad09547e41a077dd8741c20f08dbc0cf02ed93c222",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 55,
+      "playlist_response_ms": 288,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.117,
-          "bytes": 2907984
+          "download_s": 0.604,
+          "bytes": 2873392
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.117,
-          "bytes": 2787852
+          "download_s": 0.541,
+          "bytes": 3257476
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.114,
-          "bytes": 3380804
+          "download_s": 0.656,
+          "bytes": 3180020
         }
       ],
-      "max_download_ratio": 0.019,
+      "max_download_ratio": 0.109,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 0.78
+      "elapsed_s": 2.26
     },
     {
       "id": "TinyPop.uk",
@@ -998,29 +998,29 @@
       "url_hash": "6f8fd565e42fa72fdfa1d516f1aa82c1bd685ec5dd596d9377100292d1000423",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 60,
+      "playlist_response_ms": 91,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.889,
-          "bytes": 2907044
+          "download_s": 1.029,
+          "bytes": 3212732
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.941,
-          "bytes": 3535904
+          "download_s": 0.406,
+          "bytes": 3275900
         },
         {
-          "duration_s": 6.0,
-          "download_s": 0.8,
-          "bytes": 3286428
+          "duration_s": 1.08,
+          "download_s": 0.301,
+          "bytes": 638636
         }
       ],
-      "max_download_ratio": 0.157,
+      "max_download_ratio": 0.279,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 3.02
+      "elapsed_s": 2.11
     },
     {
       "id": "ToonGoggles.us",
@@ -1028,29 +1028,29 @@
       "url_hash": "173dc37c9972e4cd7c29c5711823a229b482af4a22f00dc01726d2bb8f0f8bdc",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 138,
+      "playlist_response_ms": 163,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.403,
-          "bytes": 1984716
+          "download_s": 0.379,
+          "bytes": 1977384
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.359,
-          "bytes": 2227048
+          "download_s": 0.234,
+          "bytes": 2183244
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.383,
-          "bytes": 1961780
+          "download_s": 0.245,
+          "bytes": 2172528
         }
       ],
-      "max_download_ratio": 0.067,
+      "max_download_ratio": 0.063,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 1.85
+      "elapsed_s": 1.31
     },
     {
       "id": "WOWKidz.in",
@@ -1058,29 +1058,29 @@
       "url_hash": "a8c0e5004a2b7669331cd22d90f9cccb70f898d6a4fc35f23263a3ea777f2ac9",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 294,
+      "playlist_response_ms": 874,
       "samples": [
         {
           "duration_s": 4.0,
-          "download_s": 0.211,
-          "bytes": 958048
+          "download_s": 1.674,
+          "bytes": 1014636
         },
         {
           "duration_s": 4.0,
-          "download_s": 0.127,
-          "bytes": 1233656
+          "download_s": 1.722,
+          "bytes": 941880
         },
         {
           "duration_s": 4.0,
-          "download_s": 1.142,
-          "bytes": 762340
+          "download_s": 1.474,
+          "bytes": 861040
         }
       ],
-      "max_download_ratio": 0.285,
+      "max_download_ratio": 0.43,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 1.97
+      "elapsed_s": 5.96
     },
     {
       "id": "BestofDanceTV.ee",
@@ -1088,29 +1088,29 @@
       "url_hash": "70ab23aab2b4e441c8aa41a3537960f125bb5d6a22561c8e4aad82fc1b3f90c9",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 864,
+      "playlist_response_ms": 951,
       "samples": [
         {
           "duration_s": 2.0,
-          "download_s": 1.44,
-          "bytes": 1167856
+          "download_s": 1.961,
+          "bytes": 1142852
         },
         {
           "duration_s": 2.0,
-          "download_s": 1.514,
-          "bytes": 1151312
+          "download_s": 1.9,
+          "bytes": 1164848
         },
         {
           "duration_s": 2.0,
-          "download_s": 1.674,
-          "bytes": 1079120
+          "download_s": 1.856,
+          "bytes": 854272
         }
       ],
-      "max_download_ratio": 0.837,
+      "max_download_ratio": 0.981,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 6.66
+      "elapsed_s": 7.91
     },
     {
       "id": "CaliforniaMusicChannel.us",
@@ -1118,29 +1118,29 @@
       "url_hash": "5ffe5075a02f3b65a2593c9daab4d4b714e80aaaf3c7e5d2c3bd515327e908d9",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 133,
+      "playlist_response_ms": 280,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.181,
-          "bytes": 4062492
+          "download_s": 0.572,
+          "bytes": 4108176
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.203,
-          "bytes": 3983532
+          "download_s": 0.643,
+          "bytes": 3992556
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.283,
-          "bytes": 3929952
+          "download_s": 0.678,
+          "bytes": 3992180
         }
       ],
-      "max_download_ratio": 0.047,
+      "max_download_ratio": 0.113,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.22
+      "elapsed_s": 2.6
     },
     {
       "id": "Now70s.uk",
@@ -1148,29 +1148,29 @@
       "url_hash": "01ba2bc1cf5a1127f1c6de6e47e3bb31eec83f8ac891d95b5700c050b417fbbe",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 718,
+      "playlist_response_ms": 208,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 0.161,
-          "bytes": 2658884
+          "download_s": 1.321,
+          "bytes": 2541196
         },
         {
           "duration_s": 6.0,
-          "download_s": 0.17,
-          "bytes": 2531044
+          "download_s": 1.33,
+          "bytes": 2651552
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.782,
-          "bytes": 2565072
+          "download_s": 1.319,
+          "bytes": 2533676
         }
       ],
-      "max_download_ratio": 0.297,
+      "max_download_ratio": 0.222,
       "width": 1280,
       "height": 720,
       "quality": "sample_ok",
-      "elapsed_s": 3.73
+      "elapsed_s": 4.77
     },
     {
       "id": "Now80s.uk",
@@ -1178,29 +1178,29 @@
       "url_hash": "ee013d609e5ea1a3e989771d1b37f47ae374353d383a09c7055c4b9bef43ab88",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 730,
+      "playlist_response_ms": 489,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 2.022,
-          "bytes": 3266876
+          "download_s": 1.367,
+          "bytes": 3193368
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.853,
-          "bytes": 3073236
+          "download_s": 1.359,
+          "bytes": 3156332
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.876,
-          "bytes": 3224952
+          "download_s": 1.36,
+          "bytes": 3208596
         }
       ],
-      "max_download_ratio": 0.337,
+      "max_download_ratio": 0.228,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 7.4
+      "elapsed_s": 5.19
     },
     {
       "id": "bonappetit.us",
@@ -1208,29 +1208,29 @@
       "url_hash": "a6104145d26e767d6d6b4f18f137afab7ddf8754bbeff616e409ba5e0b5c086f",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 228,
+      "playlist_response_ms": 239,
       "samples": [
         {
-          "duration_s": 6.006,
-          "download_s": 0.138,
-          "bytes": 3431188
+          "duration_s": 5.972633,
+          "download_s": 0.095,
+          "bytes": 3342828
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.364,
-          "bytes": 3300340
+          "download_s": 0.078,
+          "bytes": 3246196
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.173,
-          "bytes": 3329480
+          "download_s": 0.078,
+          "bytes": 3285488
         }
       ],
-      "max_download_ratio": 0.061,
+      "max_download_ratio": 0.016,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.25
+      "elapsed_s": 0.68
     },
     {
       "id": "Tastemade.us",
@@ -1238,29 +1238,29 @@
       "url_hash": "dda3bf79344ca9bda74bbaba441e3f4fb0aa8fa86aecf42eedf5d59d3818dfa9",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 297,
+      "playlist_response_ms": 174,
       "samples": [
         {
-          "duration_s": 5.973,
-          "download_s": 0.558,
-          "bytes": 2977920
+          "duration_s": 6.006,
+          "download_s": 0.693,
+          "bytes": 3225140
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.466,
-          "bytes": 3140728
+          "download_s": 0.605,
+          "bytes": 3074364
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.336,
-          "bytes": 3329104
+          "download_s": 0.719,
+          "bytes": 3519924
         }
       ],
-      "max_download_ratio": 0.093,
+      "max_download_ratio": 0.12,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 2.18
+      "elapsed_s": 2.49
     },
     {
       "id": "TheDesignNetwork.us",
@@ -1268,29 +1268,29 @@
       "url_hash": "44a7566b064d656f3d1190d9b94ff48bba5666bcade32d46b8c9e00c17919245",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 119,
+      "playlist_response_ms": 133,
       "samples": [
         {
           "duration_s": 6.006,
-          "download_s": 0.242,
-          "bytes": 3384564
-        },
-        {
-          "duration_s": 5.972633,
-          "download_s": 0.23,
-          "bytes": 3126252
+          "download_s": 0.623,
+          "bytes": 3310868
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.17,
-          "bytes": 3392272
+          "download_s": 0.689,
+          "bytes": 3111776
+        },
+        {
+          "duration_s": 2.6026,
+          "download_s": 0.446,
+          "bytes": 1270692
         }
       ],
-      "max_download_ratio": 0.04,
+      "max_download_ratio": 0.171,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 1.07
+      "elapsed_s": 2.3
     },
     {
       "id": "NDTVGoodTimes.in",
@@ -1298,29 +1298,29 @@
       "url_hash": "6c5837d0f4f07a0cc76622640b587e85298b08445e6757f755acd67db7e07295",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 196,
+      "playlist_response_ms": 280,
       "samples": [
         {
           "duration_s": 6.0,
-          "download_s": 2.167,
-          "bytes": 1873608
+          "download_s": 1.805,
+          "bytes": 1798972
         },
         {
           "duration_s": 6.0,
-          "download_s": 2.133,
-          "bytes": 1605708
+          "download_s": 1.827,
+          "bytes": 1519416
         },
         {
           "duration_s": 6.0,
-          "download_s": 1.988,
-          "bytes": 1318444
+          "download_s": 1.774,
+          "bytes": 1748212
         }
       ],
-      "max_download_ratio": 0.361,
+      "max_download_ratio": 0.304,
       "width": 1920,
       "height": 1080,
       "quality": "sample_ok",
-      "elapsed_s": 6.89
+      "elapsed_s": 5.99
     },
     {
       "id": "AntiquesRoadTrip.us",
@@ -1328,29 +1328,29 @@
       "url_hash": "455c23b5c60da8527df5e3e51b251f3409df194752d02c77e54af87d875fb850",
       "status": "pass",
       "decoded_frames": 1,
-      "playlist_response_ms": 109,
+      "playlist_response_ms": 207,
       "samples": [
         {
-          "duration_s": 6.006,
-          "download_s": 0.253,
-          "bytes": 3274396
+          "duration_s": 5.972633,
+          "download_s": 0.699,
+          "bytes": 3329480
         },
         {
           "duration_s": 6.006,
-          "download_s": 0.222,
-          "bytes": 3099556
+          "download_s": 0.674,
+          "bytes": 3256160
         },
         {
-          "duration_s": 0.033367,
-          "download_s": 0.14,
-          "bytes": 61288
+          "duration_s": 6.006,
+          "download_s": 0.672,
+          "bytes": 3372156
         }
       ],
-      "max_download_ratio": 4.196,
+      "max_download_ratio": 0.117,
       "width": 1920,
       "height": 1080,
-      "quality": "slow",
-      "elapsed_s": 1.07
+      "quality": "sample_ok",
+      "elapsed_s": 2.46
     }
   ]
 }
