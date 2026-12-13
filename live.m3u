@@ -263,7 +263,7 @@ http://192.168.31.113:5893/udp/233.50.201.85:5140
 #EXTINF:-1 tvg-id="浙江民生资讯广播" tvg-name="浙江民生资讯广播" tvg-logo="https://myepg.org/Logo/浙江民生资讯广播.png" group-title="广播",浙江民生资讯广播
 http://192.168.31.113:5893/udp/233.50.201.86:5140
 # Overseas selection follows.
-# Updated 2026-12-12T14:51:11.174082+00:00
+# Updated 2026-12-13T13:30:15.150311+00:00
 # Cloud sample checks; not guaranteed home-network performance or live identity.
 #EXTINF:-1 tvg-id="PetClubTV.hk" tvg-name="Pet Club TV [1080p]" tvg-logo="https://i.imgur.com/ykPNNwQ.png" tvg-chno="46" group-title="04 港台频道",Pet Club TV [1080p]
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
@@ -337,8 +337,6 @@ https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="ToonGoggles [720p]" tvg-logo="https://i.imgur.com/JMnxswq.png" tvg-chno="84" group-title="10 少儿动画",ToonGoggles [720p]
 https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
-#EXTINF:-1 tvg-id="WOWKidz.in" tvg-name="WOW Kidz [720p]" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" tvg-chno="85" group-title="10 少儿动画",WOW Kidz [720p]
-https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="BestofDanceTV.ee" tvg-name="Best of Dance TV [1080p]" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png" tvg-chno="86" group-title="11 音乐频道",Best of Dance TV [1080p]
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-name="California Music Channel [1080p]" tvg-logo="https://i.imgur.com/FyNot5W.png" tvg-chno="87" group-title="11 音乐频道",California Music Channel [1080p]
