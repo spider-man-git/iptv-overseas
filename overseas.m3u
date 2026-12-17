@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated 2026-12-16T11:45:58.470024+00:00
+# Updated 2026-12-17T05:54:55.407653+00:00
 # Cloud sample checks; not guaranteed home-network performance or live identity.
 #EXTINF:-1 tvg-id="PetClubTV.hk" tvg-name="Pet Club TV [1080p]" tvg-logo="https://i.imgur.com/ykPNNwQ.png" tvg-chno="46" group-title="04 港台频道",Pet Club TV [1080p]
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
@@ -71,8 +71,6 @@ https://amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv/itv-hellsk
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TinyPop.uk" tvg-name="Tiny Pop [1080p]" tvg-logo="https://i.imgur.com/zCTf71x.png" tvg-chno="83" group-title="10 少儿动画",Tiny Pop [1080p]
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="ToonGoggles [720p]" tvg-logo="https://i.imgur.com/JMnxswq.png" tvg-chno="84" group-title="10 少儿动画",ToonGoggles [720p]
-https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="BestofDanceTV.ee" tvg-name="Best of Dance TV [1080p]" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/dt-logo-ARVwXaV7R0NW1kmXYBxN0OA78sD706.png" tvg-chno="86" group-title="11 音乐频道",Best of Dance TV [1080p]
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="CaliforniaMusicChannel.us" tvg-name="California Music Channel [1080p]" tvg-logo="https://i.imgur.com/FyNot5W.png" tvg-chno="87" group-title="11 音乐频道",California Music Channel [1080p]
