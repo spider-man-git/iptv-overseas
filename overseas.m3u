@@ -1,5 +1,5 @@
 #EXTM3U
-# Updated 2026-12-25T06:03:40.966896+00:00
+# Updated 2026-12-26T06:00:11.889318+00:00
 # Cloud sample checks; not guaranteed home-network performance or live identity.
 #EXTINF:-1 tvg-id="PetClubTV.hk" tvg-name="Pet Club TV [1080p]" tvg-logo="https://i.imgur.com/ykPNNwQ.png" tvg-chno="46" group-title="04 港台频道",Pet Club TV [1080p]
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
